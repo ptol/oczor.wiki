@@ -167,7 +167,7 @@ func2 x =
   (setq x3 (funcall func 1 2))
   
   (setq func2 (lambda (x) (let (
-    (temp nil)
-  ) (setq temp (eql x 1))
+    (temp nil)) 
+    (setq temp (eql x 1))
     (not (and temp nil))))))
 </code></pre></td></tr></tbody></table>

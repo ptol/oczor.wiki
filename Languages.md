@@ -1,3 +1,4 @@
+# Examples of a generated code from Oczor #
 # JavaScript #
 
 <table> <tbody> <tr> <td><pre lang='haskell'><code>

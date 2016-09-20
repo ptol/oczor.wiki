@@ -1,7 +1,6 @@
 # JavaScript #
 
 <table> <tbody> <tr> <td><pre lang='haskell'><code>
-
 x1 = 1
 
 x2 = 
@@ -43,7 +42,6 @@ func2 x =
 # Lua #
 
 <table> <tbody> <tr> <td><pre lang='haskell'><code>
-
 x1 = 1
 
 x2 = 
@@ -85,7 +83,6 @@ func2 x =
 # Ruby #
 
 <table> <tbody> <tr> <td><pre lang='haskell'><code>
-
 x1 = 1
 
 x2 = 
@@ -128,7 +125,6 @@ func2 x =
 # Emacs Lisp #
 
 <table> <tbody> <tr> <td><pre lang='haskell'><code>
-
 
 
 

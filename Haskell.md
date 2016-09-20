@@ -73,8 +73,8 @@ foo = 1
 
 import Oczor.Bar
 bar = foo
-</code></pre></td><td><pre lang='haskell'><code>
 
+</code></pre></td><td><pre lang='haskell'><code>
 oczor/bar.oc
 foo = 1
 

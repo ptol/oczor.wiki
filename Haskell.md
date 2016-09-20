@@ -1,3 +1,4 @@
+# Some differences from Haskell #
 # Functions #
 <table> <tbody> <tr> <td> <pre lang='haskell'><code>
 foo :: Int -> Int

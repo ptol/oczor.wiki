@@ -1,7 +1,9 @@
 # Examples of a generated code from Oczor #
 # JavaScript #
 
-<table> <tbody> <tr> <td><pre lang='haskell'><code>
+<table> <tbody> <tr> <td>
+
+```haskell
 x1 = 1
 
 x2 = 
@@ -20,7 +22,11 @@ func2 x =
   in not (temp && false)
 
 
-</code></pre></td><td ><pre lang='javascript'><code>
+```
+
+</td><td >
+
+```javascript
   var x1 = 1;
 
   var x2 = {
@@ -38,11 +44,15 @@ func2 x =
     var temp = x === 1;
     return !(temp && false);
   };
-</code></pre></td></tr></tbody></table>
+```
+
+</td></tr></tbody></table>
 
 # Lua #
 
-<table> <tbody> <tr> <td><pre lang='haskell'><code>
+<table> <tbody> <tr> <td>
+
+```haskell
 x1 = 1
 
 x2 = 
@@ -61,7 +71,11 @@ func2 x =
   in not (temp && false)
 
 
-</code></pre></td><td ><pre lang='lua'><code>
+```
+
+</td><td >
+
+```lua
   local x1 = 1
 
   local x2 = {
@@ -79,11 +93,15 @@ func2 x =
     local temp = (x == 1)
     return (not (temp and false))
   end
-</code></pre></td></tr></tbody></table>
+```
+
+</td></tr></tbody></table>
 
 # Ruby #
 
-<table> <tbody> <tr> <td><pre lang='haskell'><code>
+<table> <tbody> <tr> <td>
+
+```haskell
 x1 = 1
 
 x2 = 
@@ -102,7 +120,11 @@ func2 x =
   in not (temp && false)
 
 
-</code></pre></td><td ><pre lang='ruby'><code>
+```
+
+</td><td >
+
+```ruby
   x1 = 1
 
   x2 = {
@@ -120,12 +142,17 @@ func2 x =
     temp = x == 1
     return !(temp && false)
   end
-</code></pre></td></tr></tbody></table>
+```
+
+</td></tr></tbody></table>
 
 
 # Emacs Lisp #
 
-<table> <tbody> <tr> <td><pre lang='haskell'><code>
+<table> <tbody> <tr> <td>
+
+```haskell
+
 
 
 
@@ -148,7 +175,11 @@ func2 x =
   in not (temp && false)
 
 
-</code></pre></td><td ><pre lang='lisp'><code>
+```
+
+</td><td >
+
+```lisp
 (let (
   (x1 nil)
   (x2 nil)
@@ -170,4 +201,8 @@ func2 x =
     (temp nil)) 
     (setq temp (eql x 1))
     (not (and temp nil))))))
-</code></pre></td></tr></tbody></table>
+```
+
+</td></tr></tbody></table>
+
+
